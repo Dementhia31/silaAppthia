@@ -38,30 +38,30 @@
             <div class="container">
                 <h1>Ajukan Layanan Akademik</h1>
                 <p class="section-desc">Lengkapi form di bawah untuk mengajukan layanan akademik Anda.</p>
-                <p><em>Form pengajuan akan tersedia pada tahap berikutnya.</em></p>
+
 
                 <!-- nama lengkap, nim, program studi, jenis layanan, tanggal pengajuan, layanan -->
                 <!-- awal form -->
-                <form action="#" target="_blank" method="post">
+                <form action="#" target="_blank" method="post" class="form-card">
                     <fieldset>
                         <legend>Data Pengajuan</legend>
 
                         <!-- input nama lengkap -->
-                         <div class="form-group">
+                        <div class="form-group">
                             <label for="nama">Nama Lengkap</label>
-                            <input type="text" id="nama">
-                         </div>
+                            <input type="text" id="nama" required placeholder="Masukkan Nama Anda">
+                        </div>
 
-                         <!-- input nim dan program studi-->
-                          <div>
+                        <!-- input nim dan program studi-->
+                        <div class="form-row">
                             <!-- nim -->
                             <div class="form-group">
                                 <label for="nim">NIM</label>
-                                <input type="text" id="nim">                              
+                                <input type="text" id="nim" required placeholder="Contoh : 241120799">
                             </div>
 
                             <!-- program studi -->
-                             <div class="form-group">
+                            <div class="form-group">
                                 <label for="prodi">Program Studi</label>
                                 <div>
                                     <select id="prodi" name="prodi">
@@ -73,10 +73,11 @@
                                         <option value="Akuntansi">Akuntansi</option>
                                     </select>
                                 </div>
-                             </div>
+                            </div>
+                        </div>
 
-                             <!-- jenis layanan dan tanggal -->
-                              <div>
+                            <!-- jenis layanan dan tanggal -->
+                            <div class="form-row">
                                 <div class="form-group">
                                     <label for="jenis">Jenis Layanan</label>
                                     <select id="jenis" name="jenis">
@@ -91,24 +92,21 @@
                                 <!-- tanggal -->
                                 <div class="form-group">
                                     <label for="tanggal">Tanggal Pengajuan</label>
-                                    <input type="date" id="tanggal" name="tanggal">
+                                    <input type="date" id="tanggal" name="tanggal" required>
                                 </div>
+                            </div>
 
                                 <!-- keterangan -->
                                 <div class="form-group">
                                     <label for="keterangan">keterangan</label>
-                                    <input type="text" id="keterangan">
+                                    <textarea type="text" id="keterangan" rows="3" placeholder="Jelaskan Pengajuan Anda"></textarea>
                                 </div>
 
                                 <!-- button -->
-                                 <div class="form-group">
+                                <div class="form-actions">
                                     <button type="submit" class="btn btn-primary">🚀Ajukan Sekarang</button>
                                     <button type="reset" class="btn btn-outline">🔁Reset</button>
-
-                                 </div>
-                              </div>
-                          </div>
-
+                                </div>
 
                     </fieldset>
                 </form>
