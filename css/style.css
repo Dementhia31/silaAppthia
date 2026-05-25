@@ -600,3 +600,61 @@ margin-top: 24px;
     border: 1px solid #334155;
     background: none;
 }
+
+/* table */
+.data-table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 16px;
+    min-width: 600px
+    /* lebar batas mutlak */
+}
+
+.data-table caption {
+    text-align: left;
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 12px
+}
+
+.data-table th,
+.data-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #334155
+    /* memberi garis bawah disetiap akhir baris */
+}
+
+/*Bedakan warna bagian thead: */
+
+.data-table th {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    /* mengubah teks menjadi huruf besar (uppercasae) */
+    letter-spacing: 0.5px
+}
+
+.data-table td {
+    color: #94a3b8;
+    font-size: 0.9rem
+}
+
+/* Zebra Stripes  */
+.data-table tbody tr:nth-child(even) {
+    background-color: rgba(30, 41, 59, 0.5); 
+    /*Warna abu-abu yang lumayan lebur transparan */
+}
+
+/* / Hover / */
+.data-table tbody tr:hover {
+    background-color: #1e293b;
+}
+
+/* / Responsif Mobile (Mengecilkan padding agar muat di HP) / */
+@media (max-width: 768px) {
+.data-table { font-size: 0.8rem; }
+.data-table th, .data-table td { padding: 8px 10px; }
+}
